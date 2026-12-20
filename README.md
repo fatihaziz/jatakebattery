@@ -4,6 +4,7 @@ You can send me mail on m.fatihalaziz@gmail.com if you have question or want to 
 
 ## License
 
-Fatih Aziz's original contributions are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC).
-This change does not apply to other contributors' work or third-party files.
+All original contributions to JatakeBattery are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC).
+
 Laravel remains under its [MIT license](https://github.com/laravel/framework/blob/v5.8.19/LICENSE.md).
+Other third-party materials retain their respective licenses.
